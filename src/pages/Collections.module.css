@@ -1,0 +1,170 @@
+.page {
+  min-height: 100vh;
+  padding-top: var(--header-height);
+  padding-bottom: 4rem;
+}
+
+.pageHeader {
+  background-color: var(--clr-slate);
+  border-bottom: 3px solid var(--clr-lime);
+  padding: 4rem 0 3rem;
+}
+
+.pageTitle {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  border-left: 8px solid var(--clr-lime);
+  padding-left: 1rem;
+  margin: 0.25rem 0;
+}
+
+.pageDesc {
+  padding-left: 1rem;
+  color: var(--clr-mist);
+  font-size: 1rem;
+}
+
+/* Collection Cards Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 5rem 0;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--clr-slate);
+  border: 3px solid var(--clr-mist);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: var(--clr-lime);
+  transform: translate(-4px, -4px);
+  box-shadow: 6px 6px 0px 0px var(--clr-lime);
+}
+
+.cardImage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .img {
+  transform: scale(1.06);
+}
+
+.imgOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(13, 13, 13, 0.6) 100%);
+}
+
+.cardBody {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cardSubtitle {
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--clr-lime);
+}
+
+.cardTitle {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  margin: 0;
+}
+
+.cardDesc {
+  color: var(--clr-mist);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.cardCount {
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-mist);
+}
+
+.cardCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  padding: 0.6rem 1.2rem;
+}
+
+/* Sub-categories */
+.subSection {
+  background-color: var(--clr-slate);
+  border-top: 3px solid var(--clr-pitch);
+  padding: 4rem 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1.2rem;
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--clr-mist);
+  border: 2px solid var(--clr-mist);
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--clr-lime);
+  color: var(--clr-pitch);
+  background-color: var(--clr-lime);
+}

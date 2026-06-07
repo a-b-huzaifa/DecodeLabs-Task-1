@@ -1,0 +1,153 @@
+.footer {
+  background-color: var(--clr-pitch);
+  border-top: 4px solid var(--clr-lime);
+  margin-top: auto;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+}
+
+@media (min-width: 768px) {
+  .top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+/* Brand column */
+.brand {
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.logo span {
+  color: var(--clr-lime);
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  font-family: var(--ff-body);
+  font-size: 0.85rem;
+  color: var(--clr-mist);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.socials {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 2px solid var(--clr-slate);
+  color: var(--clr-mist);
+  font-size: 1rem;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.socialLink:hover {
+  border-color: var(--clr-lime);
+  color: var(--clr-pitch);
+  background-color: var(--clr-lime);
+}
+
+/* Nav columns */
+.columns {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.col {
+  min-width: 120px;
+}
+
+.colHead {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--clr-lime);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--clr-slate);
+}
+
+.colLinks {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.colLinks a {
+  font-family: var(--ff-body);
+  font-size: 0.9rem;
+  color: var(--clr-mist);
+  text-decoration: none;
+  transition: color 0.15s ease, padding-left 0.15s ease;
+  display: inline-block;
+}
+
+.colLinks a:hover {
+  color: var(--clr-chalk);
+  padding-left: 0.4rem;
+}
+
+/* Bottom bar */
+.bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 1.5rem;
+  border-top: 2px solid var(--clr-slate);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+  }
+}
+
+.copy {
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--clr-mist);
+}
+
+.subtext {
+  font-family: var(--ff-body);
+  font-size: 0.75rem;
+  color: var(--clr-slate);
+}

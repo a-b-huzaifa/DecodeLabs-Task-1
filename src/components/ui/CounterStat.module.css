@@ -1,0 +1,28 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 2rem 1rem;
+  border: 3px solid var(--clr-slate);
+  border-left: 6px solid var(--clr-lime);
+  background-color: var(--clr-slate);
+}
+
+.value {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--clr-lime);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.label {
+  font-family: var(--ff-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--clr-mist);
+}

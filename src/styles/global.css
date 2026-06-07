@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;900&display=swap');
+
+:root {
+  /* Brand Colors */
+  --clr-pitch: #0D0D0D;
+  --clr-grass: #2D5016;
+  --clr-lime: #C8F135;
+  --clr-mud: #8B5E3C;
+  --clr-chalk: #F4F1EC;
+  --clr-slate: #2C2F3A;
+  --clr-mist: #B8BEC8;
+
+  /* Semantic Theme Mapping (Dark Mode by Default) */
+  --bg-primary: var(--clr-pitch);
+  --bg-secondary: var(--clr-slate);
+  --text-primary: var(--clr-chalk);
+  --text-secondary: var(--clr-mist);
+  --text-inverse: var(--clr-pitch);
+  
+  --accent-color: var(--clr-lime);
+  --accent-secondary: var(--clr-grass);
+  
+  --border-color: var(--clr-slate);
+  --border-thick: 3px solid var(--clr-chalk);
+  --border-thin: 1px solid var(--clr-slate);
+  
+  /* Font Families */
+  --ff-head: 'Montserrat', sans-serif;
+  --ff-body: 'Inter', sans-serif;
+  
+  /* Focus Indicator */
+  --focus-outline: 2px solid var(--clr-lime);
+  
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+  
+  /* Header Height */
+  --header-height: 80px;
+
+  /* Brutalist Shadows */
+  --shadow-brutal: 4px 4px 0px 0px var(--clr-lime);
+  --shadow-brutal-dark: 4px 4px 0px 0px var(--clr-pitch);
+  --shadow-brutal-chalk: 4px 4px 0px 0px var(--clr-chalk);
+}
+
+/* Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--ff-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 5.5rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+/* Typography Helpers */
+p {
+  color: var(--text-secondary);
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: all 0.2s steps(4);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Interactive Focus States */
+:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: 4px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--clr-slate);
+  border: 2px solid var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-lime);
+}
+
+/* Base Layout Container */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: var(--space-sm);
+  padding-right: var(--space-sm);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+  }
+}
+
+/* Root element reset */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+

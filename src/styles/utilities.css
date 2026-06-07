@@ -1,0 +1,193 @@
+/* Utility Classes */
+
+/* Flexbox utilities */
+.d-flex { display: flex; }
+.flex-column { flex-direction: column; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.align-center { align-items: center; }
+.flex-wrap { flex-wrap: wrap; }
+.gap-xs { gap: var(--space-xs); }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+
+/* Grid utilities */
+.grid {
+  display: grid;
+}
+.grid-2 {
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+.grid-3 {
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+.grid-4 {
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Brutalist Button Styles */
+.btn-brutal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.8rem;
+  font-family: var(--ff-head);
+  font-weight: 900;
+  text-transform: uppercase;
+  border: 3px solid var(--clr-chalk);
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.1s steps(4), box-shadow 0.1s steps(4), background-color 0.1s steps(4), color 0.1s steps(4);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  box-shadow: 4px 4px 0px 0px var(--clr-lime);
+}
+
+.btn-brutal:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--clr-lime);
+  background-color: var(--clr-lime);
+  color: var(--clr-pitch);
+}
+
+.btn-brutal:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px var(--clr-lime);
+}
+
+.btn-brutal-secondary {
+  border: 3px solid var(--clr-chalk);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  box-shadow: 4px 4px 0px 0px var(--clr-chalk);
+}
+
+.btn-brutal-secondary:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--clr-chalk);
+  background-color: var(--clr-chalk);
+  color: var(--clr-pitch);
+}
+
+.btn-brutal-secondary:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px var(--clr-chalk);
+}
+
+/* Dark Accent Buttons */
+.btn-brutal-dark {
+  border: 3px solid var(--clr-pitch);
+  background-color: var(--clr-lime);
+  color: var(--clr-pitch);
+  box-shadow: 4px 4px 0px 0px var(--clr-pitch);
+}
+
+.btn-brutal-dark:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--clr-pitch);
+  background-color: var(--clr-chalk);
+}
+
+.btn-brutal-dark:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px var(--clr-pitch);
+}
+
+/* Badges */
+.badge-brutal {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  font-family: var(--ff-head);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  border: 2px solid currentColor;
+}
+
+.badge-lime {
+  background-color: var(--clr-lime);
+  color: var(--clr-pitch);
+  border-color: var(--clr-pitch);
+}
+
+.badge-grass {
+  background-color: var(--clr-grass);
+  color: var(--clr-chalk);
+  border-color: var(--clr-chalk);
+}
+
+.badge-outline {
+  background-color: transparent;
+  color: var(--clr-lime);
+  border-color: var(--clr-lime);
+}
+
+/* Text Formatting */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-lime { color: var(--clr-lime); }
+.text-grass { color: var(--clr-grass); }
+.text-uppercase { text-transform: uppercase; }
+.font-head { font-family: var(--ff-head); }
+
+/* Spacing Padding & Margins */
+.py-xs { padding-top: var(--space-xs); padding-bottom: var(--space-xs); }
+.py-sm { padding-top: var(--space-sm); padding-bottom: var(--space-sm); }
+.py-md { padding-top: var(--space-md); padding-bottom: var(--space-md); }
+.py-lg { padding-top: var(--space-lg); padding-bottom: var(--space-lg); }
+.py-xl { padding-top: var(--space-xl); padding-bottom: var(--space-xl); }
+
+.my-xs { margin-top: var(--space-xs); margin-bottom: var(--space-xs); }
+.my-sm { margin-top: var(--space-sm); margin-bottom: var(--space-sm); }
+.my-md { margin-top: var(--space-md); margin-bottom: var(--space-md); }
+.my-lg { margin-top: var(--space-lg); margin-bottom: var(--space-lg); }
+
+/* Brutalist Card Wrapper */
+.card-brutal {
+  background-color: var(--bg-secondary);
+  border: 3px solid var(--clr-chalk);
+  box-shadow: 4px 4px 0px 0px var(--clr-chalk);
+  padding: var(--space-sm);
+  transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card-brutal:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--clr-lime);
+}
+
+/* Section Header Styles */
+.section-header {
+  margin-bottom: var(--space-lg);
+  border-left: 8px solid var(--clr-lime);
+  padding-left: var(--space-sm);
+}
+.section-title {
+  text-transform: uppercase;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+.section-subtitle {
+  color: var(--clr-lime);
+  font-family: var(--ff-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}

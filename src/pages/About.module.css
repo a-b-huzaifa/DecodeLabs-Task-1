@@ -1,0 +1,253 @@
+.page {
+  min-height: 100vh;
+  padding-top: var(--header-height);
+  padding-bottom: 4rem;
+}
+
+.pageHeader {
+  background-color: var(--clr-slate);
+  border-bottom: 3px solid var(--clr-lime);
+  padding: 4rem 0 3rem;
+}
+
+.pageTitle {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  border-left: 8px solid var(--clr-lime);
+  padding-left: 1rem;
+  margin: 0.25rem 0;
+}
+
+/* Brand Story */
+.story {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  padding: 7rem 0;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .story {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+.storyText {
+  max-width: 600px;
+}
+
+.storyHeading {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+  border-left: 8px solid var(--clr-lime);
+  padding-left: 1rem;
+}
+
+.storyText p {
+  color: var(--clr-mist);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.storyMark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  height: 200px;
+  border: 6px solid var(--clr-lime);
+  background-color: var(--clr-slate);
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.storyMark span {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 5rem;
+  color: var(--clr-lime);
+  letter-spacing: -0.05em;
+}
+
+/* Timeline */
+.timelineSection {
+  background-color: var(--clr-slate);
+  border-top: 3px solid var(--clr-pitch);
+  border-bottom: 3px solid var(--clr-pitch);
+  padding: 6rem 0;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 1rem;
+  border-left: 4px solid var(--clr-lime);
+  padding-left: 2rem;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 80px 1px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--clr-pitch);
+}
+
+.timelineItem:last-child {
+  border-bottom: none;
+}
+
+.timelineYear {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 1rem;
+  color: var(--clr-lime);
+  text-align: right;
+  padding-top: 0.2rem;
+}
+
+.timelineLine {
+  width: 2px;
+  background-color: var(--clr-mist);
+  align-self: stretch;
+  margin: 0.2rem 0;
+}
+
+.timelineEvent {
+  font-family: var(--ff-head);
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  margin-bottom: 0.5rem;
+}
+
+.timelineDesc {
+  color: var(--clr-mist);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Team */
+.teamSection {
+  padding: 7rem 0;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .teamGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.teamCard {
+  background-color: var(--clr-slate);
+  border: 3px solid var(--clr-mist);
+  padding: 2rem 1rem;
+  text-align: center;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.teamCard:hover {
+  border-color: var(--clr-lime);
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0px 0px var(--clr-lime);
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background-color: var(--clr-grass);
+  border: 3px solid var(--clr-lime);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: var(--clr-chalk);
+  margin: 0 auto 1rem;
+}
+
+.memberName {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  margin-bottom: 0.3rem;
+}
+
+.memberRole {
+  font-size: 0.8rem;
+  color: var(--clr-lime);
+  font-family: var(--ff-body);
+  font-weight: 600;
+}
+
+/* Values */
+.valuesSection {
+  background-color: var(--clr-pitch);
+  border-top: 3px solid var(--clr-lime);
+  padding: 5rem 0;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .valuesGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.valueCard {
+  background-color: var(--clr-slate);
+  border: 3px solid var(--clr-mist);
+  border-left: 6px solid var(--clr-lime);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+}
+
+.valueTitle {
+  font-family: var(--ff-head);
+  font-weight: 900;
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--clr-chalk);
+  letter-spacing: -0.01em;
+}
+
+.valueDesc {
+  color: var(--clr-mist);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
